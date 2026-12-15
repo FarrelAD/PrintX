@@ -45,10 +45,7 @@ export default function Step2Assets({
         const wsname = wb.SheetNames[0];
         const ws = wb.Sheets[wsname];
         const jsonData = XLSX.utils.sheet_to_json(ws, { header: 1 }) as (
-          | string
-          | number
-          | boolean
-          | null
+          string | number | boolean | null
         )[][];
 
         if (jsonData.length > 0) {
